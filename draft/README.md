@@ -1,26 +1,26 @@
 # SCSC 규정 개정안 안내
 
-> 상태: 총회 의결 전 초안  
-> 작성일: 2026-08-11  
-> 최종 정비일: 2026-08-14  
-> 현행 `../rules.md`와 현행 두 세칙은 새 규정의 적법한 시행 전까지 적용한다.  
+## 검토 상태
 
-## 문서 체계
+이 자료는 복원한 개정 초안을 바탕으로 명세 수준과 조문 형식을 정리한 검토안이다. 의결·시행된 규정을 뜻하지 않는다. TF에서 검토한 방향과 수치를 출발점으로 삼으며 종전 회칙으로 되돌리는 정리안이 아니다.
 
-| 순위 | 문서 | 기능 |
-|---:|---|---|
-| 1 | [SCSC 회칙안](rules_draft.md) | 회원권, 기관, 총회 전속사항, 임원회의의 포괄적 운영 권한과 기본 통제 |
-| 2 | [SCSC 의사결정 세칙안](subrules/A_decision_rules_draft.md) | 총회·임원회의·회원발의·선거·TF·긴급결정 절차 |
-| 2 | [SCSC 지원금 및 재정집행 세칙안](subrules/B_funding_rules_draft.md) | 예산·지원·지급·정산·자산·계정·청산 |
-| 2 | [법인으로 보는 단체 SCSC 운영 세칙안](subrules/C_tax_entity_rules_draft.md) | 세무단체의 대표·행정·신고·재산 관리 |
-| 2 | [SCSC 징계 및 권리보호 세칙안](subrules/D_discipline_rights_rules_draft.md) | 신고·보호조치·심사·징계·재검토 |
-| 3 | [SCSC 운영방침 초안](policies/README.md) | 회원 등록·회비·SIG·대회·행사·개인정보 처리 |
-| 4 | [운영통제 매뉴얼·기록 서식](forms/) | 집행 순서와 필요한 행정기록 |
-| 시행 확인 | [규정 시행 후 필수 확인 매뉴얼](../규정_시행_후_필수_확인_매뉴얼.md) | 실제 계좌·세무·외부요건·개인정보·자산 확인 |
-| 작성 기준 | [규정 작성 기준과 참고 근거](../research/rule_authoring_practices.md) | 법제처·국립국어원·대학 동아리 비교에 따른 편집 기준 |
+## 읽을 자료
 
-문서는 `회칙 > 세칙 > 운영방침 > 매뉴얼·서식·행정기록` 순으로 적용한다. 총회는 회칙과 전속사항을 결정하고, 임원회의는 그 밖의 모든 운영 사항과 하위 규정을 결정한다. 회원발의가 있으면 총회가 임원회의의 규정·결정을 재검토할 수 있다.
+| 자료 | 내용 |
+|---|---|
+| [회칙안](rules_draft.md) | 회원·임원·의사결정·재정·징계·개정·해산의 기본 규정 |
+| [세칙 A](subrules/A_decision_rules_draft.md) | 회의·선거·공고·기록·이의 절차 |
+| [세칙 B](subrules/B_funding_rules_draft.md) | 지원금액·승인·지급·정산 |
+| [세칙 C](subrules/C_tax_entity_rules_draft.md) | 법인으로 보는 단체의 행정·재산 관리 |
+| [세칙 D](subrules/D_discipline_rights_rules_draft.md) | 징계·보호조치·권리구제 |
+| [운영방침 P1–P4](policies/README.md) | 등록·OB 접근, 회비, SIG·대회, 개인정보 |
+| [운영 매뉴얼](forms/operations_control_manual.md)·[기록 서식](forms/operations_control_record_templates.md) | 집행·증빙·인계 업무 |
+| [TF 설치 서식](forms/TF_installation_notice_template.md) | 목적·위임·기간·예산·종료 보고 |
 
-## 주요 금액
+회칙·세칙·운영방침 아홉 문서의 합본은 [SCSC 규정 개정 검토안](SCSC_rules_draft_bundle.pdf)이다. 매뉴얼·서식은 개별 PDF로 제공한다. Markdown이 편집 원본이다.
 
-컴퓨터 관련 SIG는 학기당 50,000원, SIG·PIG 회식비는 참석 회원 1인당 10,000원, 기초 SIG장 장려금은 SIG당 150,000원이다. 대회 지원은 참가 회원 1인당 10,000원이며 전원 회원이고 공식 숙박이 필요하면 20,000원이다. 회계 단독 승인 한도는 건별 300,000원이고 가예산은 30일간 학기 누계 500,000원이다.
+## 이번 정리의 범위
+
+반복 문장, 중복된 입력항목과 세부 운영 설명을 줄였다. 회원권·기관의 권한·의결 기준·지원금액·권리구제의 핵심 효과는 유지한다. 관리자 직위 삭제와 부회장 인원 제한 해제 등 확인된 후속 논의는 반영한다.
+
+구체적인 변경과 비교 수준은 [명세·형식 정리 검토](../research/specification_revision_review.md), 남은 정책 충돌은 [확인 안건](../research/rule_revision_decision_agenda.md)에 기록한다. 검토·채택 순서는 [개정 절차](../revision_plan.md)를 따른다.
