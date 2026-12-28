@@ -1,0 +1,93 @@
+{
+  "scope": "structure-source-integrity-output-correspondence; not policy or legal approval",
+  "passed": true,
+  "passed_checks": 223,
+  "errors": [],
+  "pdfs": {
+    "CHANGELOG.pdf": {
+      "pages": 1,
+      "checked_chunks": 27,
+      "missing_chunks": 0
+    },
+    "README.pdf": {
+      "pages": 2,
+      "checked_chunks": 33,
+      "missing_chunks": 0
+    },
+    "draft/README.pdf": {
+      "pages": 1,
+      "checked_chunks": 26,
+      "missing_chunks": 0
+    },
+    "draft/SCSC_rules_draft_bundle.pdf": {
+      "pages": 51,
+      "checked_chunks": 1353,
+      "missing_chunks": 0
+    },
+    "draft/rules_draft.pdf": {
+      "pages": 10,
+      "checked_chunks": 239,
+      "missing_chunks": 0
+    },
+    "draft/subrules/A_decision_rules_draft.pdf": {
+      "pages": 2,
+      "checked_chunks": 25,
+      "missing_chunks": 0
+    },
+    "draft/subrules/B_funding_rules_draft.pdf": {
+      "pages": 4,
+      "checked_chunks": 79,
+      "missing_chunks": 0
+    },
+    "draft/subrules/C_tax_entity_rules_draft.pdf": {
+      "pages": 1,
+      "checked_chunks": 22,
+      "missing_chunks": 0
+    },
+    "research/draft_traceability.pdf": {
+      "pages": 10,
+      "checked_chunks": 347,
+      "missing_chunks": 0
+    },
+    "research/formal_drafting_reference.pdf": {
+      "pages": 2,
+      "checked_chunks": 37,
+      "missing_chunks": 0
+    },
+    "research/policy_options_review.pdf": {
+      "pages": 16,
+      "checked_chunks": 459,
+      "missing_chunks": 0
+    },
+    "research/rule_revision_decision_agenda.pdf": {
+      "pages": 4,
+      "checked_chunks": 115,
+      "missing_chunks": 0
+    },
+    "research/source_disposition_review.pdf": {
+      "pages": 28,
+      "checked_chunks": 982,
+      "missing_chunks": 0
+    },
+    "research/validation_report.pdf": {
+      "pages": 3,
+      "checked_chunks": 81,
+      "missing_chunks": 0
+    },
+    "revision_plan.pdf": {
+      "pages": 2,
+      "checked_chunks": 41,
+      "missing_chunks": 0
+    },
+    "web_rules_comparison.pdf": {
+      "pages": 3,
+      "checked_chunks": 66,
+      "missing_chunks": 0
+    },
+    "규정_시행_후_필수_확인_매뉴얼.pdf": {
+      "pages": 1,
+      "checked_chunks": 8,
+      "missing_chunks": 0
+    }
+  }
+}

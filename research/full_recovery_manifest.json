@@ -1,0 +1,165 @@
+{
+  "status": "restored and SHA-256 verified",
+  "source": "/home/jihoon/scsc_rules/archive/2026-08-draft",
+  "pre_recovery_snapshot": "/home/jihoon/scsc_rules/archive/pre-full-recovery-20260911-114444",
+  "preserved_active_file_count": 109,
+  "restored_file_count": 39,
+  "restored_files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "795ddc0aa01af9e81ab5fd5b76f03ed14fdcb6284da0630564ed65514db548cf"
+    },
+    {
+      "path": "CHANGELOG.pdf",
+      "sha256": "20d88dc174c6e1291622ad715ef24cf77fb17e2ad8544dc8cf9831f52ed681a6"
+    },
+    {
+      "path": "build_documents.py",
+      "sha256": "978767b07b82aef5f52556ca2215a90b33c1db09a563e8bd01a1c711f04ece07"
+    },
+    {
+      "path": "draft/README.md",
+      "sha256": "bef27cf71c0adc9d938385f2de6dbc39de5c87ccc9369cc4c10fc6b120b9da3f"
+    },
+    {
+      "path": "draft/README.pdf",
+      "sha256": "5c63fc5d12735b22101ebbc8c27d638b251f65b74c184bb9e86c17a0385ca8d7"
+    },
+    {
+      "path": "draft/SCSC_rules_draft_bundle.pdf",
+      "sha256": "fb6e4e5b0a781a3e701332c44a7e6384202daa64a47a83013cfdfea177e991f5"
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "sha256": "315db146f6f28b874b32c50892be1a18c13b28abf3af623fe5efa4beb9fd73b1"
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.pdf",
+      "sha256": "0d2febba1382ffcef7cae7284c9bc036f4f0a7662cecc1c384820b9b15613284"
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "sha256": "91edaf47ec20d1c4fd33e84d8d0bdfe7eada5d582168dbce1eabeb1c6e8cd47c"
+    },
+    {
+      "path": "draft/forms/operations_control_manual.pdf",
+      "sha256": "bb27f5716b8bbfd63041bd17dbc33a6d8f45adee3722afa6ea6271a86256076f"
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "sha256": "ee237efd67f256b53747a6eb0dd0cd84105893dd318d768292bf5f59a02eadb5"
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.pdf",
+      "sha256": "af9e4e470ff44c77e9848347839ea2d93a043cd18dcf4323bfc940944e3abd39"
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "sha256": "bc4807c6464f0b2b54d7cf55b080c953d69d6f87ef385b2d9c1b568a079d0077"
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.pdf",
+      "sha256": "4ccff6a3dbe2bf2bc51f690ba76515bc5d7ff69fd8482fbcf50d3177356499c1"
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "sha256": "7992623844ca19c4df42f3dcedd41ec323aea0884d6717942175142486b71e65"
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.pdf",
+      "sha256": "3a5f79b5ace3a7dfdc8a692d03453356078023febe8120fb69e5e2899ff5711f"
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "sha256": "0d22c728f998668326d058a3b6d293b321792d34e9e8e52e74b8084881890da5"
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.pdf",
+      "sha256": "c0c9adfe848dc99a716761461a4ad5af17c9497511088a665e830df3fad1a1d8"
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "sha256": "d53eb12943482eb836de940d15fd37c9bb2138fce0eba02d950a1ff39a2a6d79"
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.pdf",
+      "sha256": "db7be8e35e633b3137287eea4341e3671c9dbd082cad9ffd21440e25a25edfde"
+    },
+    {
+      "path": "draft/policies/README.md",
+      "sha256": "fc462f3cc562b0703e98237295e5f195d2cc93ceac2cc2f93f922802ce10a2bc"
+    },
+    {
+      "path": "draft/policies/README.pdf",
+      "sha256": "4e9023f273d8ff85f723d75d5bfdee4456d01b08b022bad7b9f967b24ced2e4f"
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "sha256": "73af36de0a8bc1e4a282e41dec82d254595167902de0b2e8de552b9868342306"
+    },
+    {
+      "path": "draft/rules_draft.pdf",
+      "sha256": "91ef414236101c1d725aec2ea2002145380636f2a604ce89ff8d7dd473638271"
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "sha256": "00b6b996662cbf98272d03b10e1084855fd5ea9455db04aa6bd9f644d51c0545"
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.pdf",
+      "sha256": "de4816fbeda1e472e643b54ff4a89fbf2a696337282703e4fb0bc38ee712ebcb"
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "sha256": "87bbd57d879234a7874f1235716c655b3303ba2fbb1e6ec35b169f9b97fba169"
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.pdf",
+      "sha256": "1a912a90e179e9496ff181fc622f2b42e5385e8ba057777f627ea994009aba56"
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "sha256": "780743897d042643d10d88fb917c4537b49086a0970bc048f968661afa493142"
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.pdf",
+      "sha256": "c7a0f484c581b187b10bd8b7fb66c4c3fe26dcf3899cdb9c5986a3fd1f1ffc76"
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "sha256": "075b9da5ad53021f053c1d671bde11a39840eb82e1049b115f14f925a180e13e"
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.pdf",
+      "sha256": "8b11801ecfabb27d3099d44a2a22884a15cf8ad91fe74b4cab4cac83d36e2c75"
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "sha256": "7726a4cba86e94a30c7487c783e56ce29d27e5a0455d24dc3a6b416774cc8b2f"
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.pdf",
+      "sha256": "441f86ff135593de56d5e188e9e358c5bb4bb159796bb640bd3053d58b21a628"
+    },
+    {
+      "path": "revision_plan.md",
+      "sha256": "fcdde5358367562c4c6cf2934d7b7d8224459af3e428825acd71fa25341e52d8"
+    },
+    {
+      "path": "revision_plan.pdf",
+      "sha256": "76e2fd16482cacb649875b7b1523e30737392f5bd7fc3cb03fdd840dfee1bd37"
+    },
+    {
+      "path": "validate_documents.py",
+      "sha256": "9ba2d07c4d9b6720e281d7a2c7d5be8e57ea1d3ba2acbae4287d209bbfab8c5c"
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "sha256": "b03f47e76b25323be898f6235d62a0c69ce0fd2efa98881503ac54afc4b57be9"
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.pdf",
+      "sha256": "dac64ff6db254cea0367b321f3aefef907b3c95e80734b0755d71aeefbabc751"
+    }
+  ]
+}

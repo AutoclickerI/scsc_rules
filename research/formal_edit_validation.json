@@ -1,0 +1,557 @@
+{
+  "snapshot": "/home/jihoon/scsc_rules/archive/pre-formal-edit-20260911",
+  "checks": [
+    {
+      "path": "CHANGELOG.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "README.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/README.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/README.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/README.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/README.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/README.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/README.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/README.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/README.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/README.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/policies/README.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/rules_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "research/rule_revision_decision_agenda.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "research/specification_revision_review.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "research/specification_revision_review.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "research/specification_revision_review.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "research/specification_revision_review.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "research/specification_revision_review.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "research/validation_report.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "research/validation_report.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "research/validation_report.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "research/validation_report.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "research/validation_report.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "revision_plan.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "revision_plan.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "revision_plan.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "revision_plan.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "revision_plan.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "web_rules_comparison.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "web_rules_comparison.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "web_rules_comparison.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "web_rules_comparison.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "web_rules_comparison.md",
+      "check": "headings",
+      "passed": true
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "check": "numbers",
+      "passed": true
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "check": "article_identifiers",
+      "passed": true
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "check": "quoted_terms_and_references",
+      "passed": true
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "check": "thresholds_and_modal_qualifiers",
+      "passed": true
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "check": "headings",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Exact preservation of numbers, article identifiers, quoted terms/references, modal/threshold phrases and headings; prose equivalence reviewed separately."
+}

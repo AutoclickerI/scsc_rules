@@ -1,0 +1,139 @@
+{
+  "status": "decision-stage-not-adopted",
+  "built_at_utc": "2026-09-11T02:04:05.840272+00:00",
+  "baseline_sha256": {
+    "rules.md": "8a371b785f1c4bd9d8e3526f68eb5357c7896dba570e624d2b5ae6ecab45e00b",
+    "A_SCSC_임원진_의사결정과정_세칙.md": "1da061dfe2e8a9cbb752f01a9e15af18b5e40911e989181f84642d0a181503c8",
+    "B_SCSC_지원금_운영방침_및_신청절차_세칙.md": "14a689b7cf2528829f16100f2eb5f0e84350bd2983b0074ac00188cc20f2e25d"
+  },
+  "source_sha256": {
+    "README.md": "214d150c981e8800b4c4f9e380bcb6c32316989affe06a1a6a13c0cbf5be0f4d",
+    "research/rule_revision_decision_agenda.md": "4e6c2436eada9b9ead3a8e6a77c4b4d8ced81a38e58e3260b5df26e34ab1a578",
+    "research/policy_options_review.md": "571f7d6c16ecbd322e14df1b92d42fee15cab26b3698a7046ad786731e1300a3",
+    "draft/README.md": "f83849175fa028a2860b4aefde6d285a1f7884e90587eeab8478147ccfa02146",
+    "draft/rules_draft.md": "6c264a5f16b8efefeba214d0290b06d369fd28f255e7bf9eee8a11744f90a95b",
+    "draft/subrules/A_decision_rules_draft.md": "07eeb00908559fb33f591b2ae40ba4d357608f9f892468484ad14cac39ee3a53",
+    "draft/subrules/B_funding_rules_draft.md": "bd910c81a525b6f747b05772064c45bb9ca37711e85cd06a6f41dc100e9493a5",
+    "draft/subrules/C_tax_entity_rules_draft.md": "7fde94df085c66fe292641438c62aed8e2590463ba1585cefed01603d612ec1f",
+    "research/draft_traceability.md": "1661de8f43b3e44afdd47c9d0bbc55ba6a2e3e53599d741735c9d8a956313f6d",
+    "research/source_disposition_review.md": "9356d418cbf031409e77ec69ce8e01e1d184cc8e790b042d71a1d6a63c7f1973",
+    "revision_plan.md": "67de1ce59f40379ba9fae73a67a9a63785a9c0f80b6789e6d3b72964eb06355f",
+    "research/formal_drafting_reference.md": "2fc3cb7609f52ae0ce5f5ea286270dcc1e5a5f62a16ce4f6147a4425e5ee40af",
+    "research/validation_report.md": "bcdd5971474522d44297a9fba59112d7932aad23b63f667e3a03a43863d54712",
+    "CHANGELOG.md": "a8c289d8e6769120845b96cf0fe8ad72e4dac90ef6f646f9e4eb80b670171d8d",
+    "규정_시행_후_필수_확인_매뉴얼.md": "acbe75014d0cd52c8341cf65605502ab910f9aa10514cd603c541f28b969395d",
+    "web_rules_comparison.md": "7a905c3433963ac529f80d37b247fa9b811b79e3231f5ce6d7054422477385dc"
+  },
+  "outputs": {
+    "README.pdf": {
+      "sha256": "697c5531b5f6840bf6f4508b8b68ed6bc6286bdcee07beae54b8d0e5d3cbbf3b",
+      "sources": [
+        "README.md"
+      ]
+    },
+    "research/rule_revision_decision_agenda.pdf": {
+      "sha256": "9add831d064d17144083ffce5437bf12828e67c0292521ec42b7235b6b40aed4",
+      "sources": [
+        "research/rule_revision_decision_agenda.md"
+      ]
+    },
+    "research/policy_options_review.pdf": {
+      "sha256": "08712d5483407b1c99ce6ad1a12bef78b92b0160c1bc4534665199897cfa878e",
+      "sources": [
+        "research/policy_options_review.md"
+      ]
+    },
+    "draft/README.pdf": {
+      "sha256": "40863b6e870168da2513a9e03b385ef1f478b6686f4e3eda1265123eae56c5dc",
+      "sources": [
+        "draft/README.md"
+      ]
+    },
+    "draft/rules_draft.pdf": {
+      "sha256": "bc91f01c080fda099472c67bf1d161129b8303a75ea6c91d8d3b972b7c19866e",
+      "sources": [
+        "draft/rules_draft.md"
+      ]
+    },
+    "draft/subrules/A_decision_rules_draft.pdf": {
+      "sha256": "531d8f948a3ce7e3487c7356660b1655d549cffb0c13545f1233b4b205e14444",
+      "sources": [
+        "draft/subrules/A_decision_rules_draft.md"
+      ]
+    },
+    "draft/subrules/B_funding_rules_draft.pdf": {
+      "sha256": "ffd7d8493cdf81aeb3a1433d85fc52a492be1d0df2acac3e3cdbeb7cbc38d83a",
+      "sources": [
+        "draft/subrules/B_funding_rules_draft.md"
+      ]
+    },
+    "draft/subrules/C_tax_entity_rules_draft.pdf": {
+      "sha256": "89a1da720210a5f9eb72da5745c0f061d6bec99c024a53cfcfb50dc868a3b8f9",
+      "sources": [
+        "draft/subrules/C_tax_entity_rules_draft.md"
+      ]
+    },
+    "research/draft_traceability.pdf": {
+      "sha256": "8bf38e0f74683a60567f57bb85f5c62c88137416ce18a391077358fbeb3208e1",
+      "sources": [
+        "research/draft_traceability.md"
+      ]
+    },
+    "research/source_disposition_review.pdf": {
+      "sha256": "a183c7cac5e0b0a5668d7c1360b0a318ca7b86968c69d7d4ee7349c9722e87c5",
+      "sources": [
+        "research/source_disposition_review.md"
+      ]
+    },
+    "revision_plan.pdf": {
+      "sha256": "0e2da0f257bb86d8f618cdfd1bd9f71f7e19c6d7e93511a35df57b9e27342304",
+      "sources": [
+        "revision_plan.md"
+      ]
+    },
+    "research/formal_drafting_reference.pdf": {
+      "sha256": "50552b2806984c1c9bfe90785e12cac6a8ab1fb215d32e9d79ffd116331ec4a3",
+      "sources": [
+        "research/formal_drafting_reference.md"
+      ]
+    },
+    "research/validation_report.pdf": {
+      "sha256": "d5342b1c2f070a3c74fe7ce5c2fe8c4b361169a8e846491f65891cdd3cc59e7a",
+      "sources": [
+        "research/validation_report.md"
+      ]
+    },
+    "CHANGELOG.pdf": {
+      "sha256": "38b910650da613a1da3dcf0a945218a041030508b197913ce1c99ab58f8378c1",
+      "sources": [
+        "CHANGELOG.md"
+      ]
+    },
+    "규정_시행_후_필수_확인_매뉴얼.pdf": {
+      "sha256": "2435720da5ec1c373db5cd0c080aed333a1ce5ae3397a528c9e28e76095230e1",
+      "sources": [
+        "규정_시행_후_필수_확인_매뉴얼.md"
+      ]
+    },
+    "web_rules_comparison.pdf": {
+      "sha256": "ff81a331036afd20e21fc1d88bd372d1e24e8a283cbdba8aff9edfc365a2aebf",
+      "sources": [
+        "web_rules_comparison.md"
+      ]
+    },
+    "draft/SCSC_rules_draft_bundle.pdf": {
+      "sha256": "9c8aca40dffab6bbd915f9354fa75cd0a17ef264b7bcd173cee0c7a016801660",
+      "sources": [
+        "research/rule_revision_decision_agenda.md",
+        "research/policy_options_review.md",
+        "draft/README.md",
+        "draft/rules_draft.md",
+        "draft/subrules/A_decision_rules_draft.md",
+        "draft/subrules/B_funding_rules_draft.md",
+        "draft/subrules/C_tax_entity_rules_draft.md",
+        "research/draft_traceability.md",
+        "revision_plan.md"
+      ]
+    }
+  }
+}

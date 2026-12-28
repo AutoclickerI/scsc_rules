@@ -1,0 +1,175 @@
+{
+  "status": "archived-baseline-revision-not-enacted",
+  "documents": [
+    {
+      "source": "draft/rules_draft.md",
+      "source_sha256": "86487826080969278e271282f234105a851aee8dca26a0cf3df68c1c9561fc8c",
+      "pdf": "draft/rules_draft.pdf",
+      "pdf_sha256": "cb76116960b7b378e67f52f1e3a57e2a88b65281ba5b2a5b2dbff7c683479514",
+      "pages": 8
+    },
+    {
+      "source": "draft/subrules/A_decision_rules_draft.md",
+      "source_sha256": "f6ac937a0a851968ce381ff11428e1041b799c7927bafbceaf721afe3bad49b6",
+      "pdf": "draft/subrules/A_decision_rules_draft.pdf",
+      "pdf_sha256": "1ad653daee0e2ac0bd94592668b6282088b83c4f78f3b2bdad45f41e906b7f25",
+      "pages": 5
+    },
+    {
+      "source": "draft/subrules/B_funding_rules_draft.md",
+      "source_sha256": "8e3aa7a9d8be73709cdca320c2aeaca53fa6859d3074c00f3e1a4970fafdb665",
+      "pdf": "draft/subrules/B_funding_rules_draft.pdf",
+      "pdf_sha256": "4b7943552c4dc169eb3fb7807124b6b73948989cba9a3c4978660816043ad9ae",
+      "pages": 6
+    },
+    {
+      "source": "draft/subrules/C_tax_entity_rules_draft.md",
+      "source_sha256": "4cd16c8f816bb4917efa65983afaf2010e05d9d2226f3be9be74dbb8ecb0eec4",
+      "pdf": "draft/subrules/C_tax_entity_rules_draft.pdf",
+      "pdf_sha256": "33e8c2eaf4b9b4083d5b93db3ca55526a51580c699eba57e170d5d14dad87f0c",
+      "pages": 3
+    },
+    {
+      "source": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "source_sha256": "dd618b6ed24704093bcdd5200eeda3a7ef69790ca1da6d86d462cfa6e8d53772",
+      "pdf": "draft/subrules/D_discipline_rights_rules_draft.pdf",
+      "pdf_sha256": "8d3cc5518a57ed14a702958209751d410f71557dadae9b74d62334a60d979887",
+      "pages": 4
+    },
+    {
+      "source": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "source_sha256": "1931ad8e59bc015e780bcc33c745e981b353034ccb7ae4d06ac4cbf18308f664",
+      "pdf": "draft/policies/P1_membership_registration_OB_access_policy_draft.pdf",
+      "pdf_sha256": "21aef5b8e5258d35a77fd0533a1263f32483d5838acc8123deada8aabf76d034",
+      "pages": 2
+    },
+    {
+      "source": "draft/policies/P2_dues_collection_policy_draft.md",
+      "source_sha256": "4a4127702d3d9430dcec4ded515798487491a1687387d5d544ae6d271603b864",
+      "pdf": "draft/policies/P2_dues_collection_policy_draft.pdf",
+      "pdf_sha256": "e52f5d1ad951d91cf0b60c7c5d2d59fd83eaf439d28ab5cd00221ecbd34b1382",
+      "pages": 1
+    },
+    {
+      "source": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "source_sha256": "02faa2cc69f977959f0cf70e3a81be239e6d8178cc761066e0175975a23d2231",
+      "pdf": "draft/policies/P3_SIG_competition_administration_policy_draft.pdf",
+      "pdf_sha256": "716026ac82dd30442335b9a5118d1d6d844d58e54e9ba27ef8d0a9f7409f111b",
+      "pages": 2
+    },
+    {
+      "source": "draft/policies/P4_privacy_policy_draft.md",
+      "source_sha256": "9095bb6d0b21f5e27d2dc758b3cc32e87d1b745ce81aebec81f7e6bb3b5c8931",
+      "pdf": "draft/policies/P4_privacy_policy_draft.pdf",
+      "pdf_sha256": "7e8a33dafbaa928172f392006c21ed37e5865a20960d77f5471bdc83dcd0fc93",
+      "pages": 2
+    },
+    {
+      "source": "README.md",
+      "source_sha256": "97024ffc6d8d9fbcc1454f91a474eb5ae112e99db6740ed826e7069633a61959",
+      "pdf": "README.pdf",
+      "pdf_sha256": "075f4c290f631f545065f0efe75255a8656bec9d1f7464b3fa1ed8605620de79",
+      "pages": 1
+    },
+    {
+      "source": "draft/README.md",
+      "source_sha256": "d05835d56ef823a4d68c21bafcad8b661dbcf0f44e7fbbe7b52114b56c7bed1a",
+      "pdf": "draft/README.pdf",
+      "pdf_sha256": "b9792ad6df545bbaccbea30ce6a79b35f6236634f03d540b708c4ece7332d956",
+      "pages": 1
+    },
+    {
+      "source": "draft/policies/README.md",
+      "source_sha256": "9ed1c40e31728b559d19094870d6809cd1d0f3804bfc85a6e994ae09e0587992",
+      "pdf": "draft/policies/README.pdf",
+      "pdf_sha256": "7694d8ece8e31e7793d54b9eab83f055c32437bcc2a96cec5de04ed2997d6930",
+      "pages": 1
+    },
+    {
+      "source": "draft/forms/TF_installation_notice_template.md",
+      "source_sha256": "a707c47dd614506dd872aa7e5e95bb62584ee735d477c575bfff79cddd782399",
+      "pdf": "draft/forms/TF_installation_notice_template.pdf",
+      "pdf_sha256": "194928cd0746fd8fd4a59a1d82bd31aa6b550028fb5a1f36c96f17c638f96a29",
+      "pages": 1
+    },
+    {
+      "source": "draft/forms/operations_control_record_templates.md",
+      "source_sha256": "2437ac79180748111ab4cf2b63a5abc31a5216b7493d7e147666ce8d7a41ae41",
+      "pdf": "draft/forms/operations_control_record_templates.pdf",
+      "pdf_sha256": "eb5164ed10e5b5fbb10d8b43927cb9e14a90505344a0f10777b1ef5f4e9ba416",
+      "pages": 4
+    },
+    {
+      "source": "draft/forms/operations_control_manual.md",
+      "source_sha256": "5a0550df2409342627350ac2cf140f708952a104706bf76f8b990bcf83144b42",
+      "pdf": "draft/forms/operations_control_manual.pdf",
+      "pdf_sha256": "e6f9859a9af2433f504327647c08b3dc8eee20cb1e75d5fef7a3adbe7348a4db",
+      "pages": 3
+    },
+    {
+      "source": "규정_시행_후_필수_확인_매뉴얼.md",
+      "source_sha256": "578b8dbc89805ab2d9a35cc021bd8bbae917d86100f8cad5c5c044c134273b34",
+      "pdf": "규정_시행_후_필수_확인_매뉴얼.pdf",
+      "pdf_sha256": "cfd029b55fddb8ac13881b8dde2793b97d6ced114ebaae80debe5348a32cc8b9",
+      "pages": 1
+    },
+    {
+      "source": "revision_plan.md",
+      "source_sha256": "b1e405d11e2535a73ef9642ecf07f706e4d9356aabcbe478edfd5aa9e464bebd",
+      "pdf": "revision_plan.pdf",
+      "pdf_sha256": "8984c040fb75b3a6ad24a5bcef289229994d117ccf884f2446626238351aefe4",
+      "pages": 1
+    },
+    {
+      "source": "CHANGELOG.md",
+      "source_sha256": "bcec7029cbbaf9da478d36f4e3f63bd5ecaf482f57e15debc07a3b846216e601",
+      "pdf": "CHANGELOG.pdf",
+      "pdf_sha256": "2effb760edd670aaf6ee289d66a7fef9e64302bb4544bd991f0f311048bafa40",
+      "pages": 1
+    },
+    {
+      "source": "web_rules_comparison.md",
+      "source_sha256": "7a905c3433963ac529f80d37b247fa9b811b79e3231f5ce6d7054422477385dc",
+      "pdf": "web_rules_comparison.pdf",
+      "pdf_sha256": "30294a9d1e0975b189c9a335e04ff346d131ad802d9ea6685d990431702af57a",
+      "pages": 2
+    },
+    {
+      "source": "research/rule_revision_decision_agenda.md",
+      "source_sha256": "b0f70161b8b53d5cf788084d85445ffb8b0fa73a45a2678fa65832ae9e3bb27a",
+      "pdf": "research/rule_revision_decision_agenda.pdf",
+      "pdf_sha256": "2286606278b71e564447e8ba3893c0f348931e604667e5f9aa0d63544cd009cc",
+      "pages": 2
+    },
+    {
+      "source": "research/specification_revision_review.md",
+      "source_sha256": "c1dec7d7839059b9d06ff26c69a1c9e62e705c1dd186e2b18f974905bd6d357c",
+      "pdf": "research/specification_revision_review.pdf",
+      "pdf_sha256": "34576ded4bb2c5e21ff654824c8cdd3729283f8b4dfca26aa6e8e8d921e0b233",
+      "pages": 3
+    },
+    {
+      "source": "research/validation_report.md",
+      "source_sha256": "118a98e0f55148fbfe9bbd2e9226bf5c2dfc18e150c1d2ceead4a8bd643d9d4c",
+      "pdf": "research/validation_report.pdf",
+      "pdf_sha256": "18b1a124b01df57e00b5a861e3a995d80e8dac2e70293c0ad18aaeb3d58cd242",
+      "pages": 1
+    }
+  ],
+  "bundle": {
+    "pdf": "draft/SCSC_rules_draft_bundle.pdf",
+    "pdf_sha256": "99508075de91766ff096c6de9c0e285b106b09b6260c9285d039b24668f32b92",
+    "sources": [
+      "draft/rules_draft.md",
+      "draft/subrules/A_decision_rules_draft.md",
+      "draft/subrules/B_funding_rules_draft.md",
+      "draft/subrules/C_tax_entity_rules_draft.md",
+      "draft/subrules/D_discipline_rights_rules_draft.md",
+      "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "draft/policies/P2_dues_collection_policy_draft.md",
+      "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "draft/policies/P4_privacy_policy_draft.md"
+    ],
+    "pages": 33
+  }
+}

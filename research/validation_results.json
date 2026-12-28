@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_only": false,
+  "checks_passed": 829,
+  "errors": [],
+  "pdf_pages": {
+    "draft/rules_draft.pdf": 8,
+    "draft/subrules/A_decision_rules_draft.pdf": 5,
+    "draft/subrules/B_funding_rules_draft.pdf": 6,
+    "draft/subrules/C_tax_entity_rules_draft.pdf": 3,
+    "draft/subrules/D_discipline_rights_rules_draft.pdf": 4,
+    "draft/policies/P1_membership_registration_OB_access_policy_draft.pdf": 2,
+    "draft/policies/P2_dues_collection_policy_draft.pdf": 1,
+    "draft/policies/P3_SIG_competition_administration_policy_draft.pdf": 2,
+    "draft/policies/P4_privacy_policy_draft.pdf": 2,
+    "README.pdf": 1,
+    "draft/README.pdf": 1,
+    "draft/policies/README.pdf": 1,
+    "draft/forms/TF_installation_notice_template.pdf": 1,
+    "draft/forms/operations_control_record_templates.pdf": 4,
+    "draft/forms/operations_control_manual.pdf": 3,
+    "규정_시행_후_필수_확인_매뉴얼.pdf": 1,
+    "revision_plan.pdf": 1,
+    "CHANGELOG.pdf": 1,
+    "web_rules_comparison.pdf": 2,
+    "research/rule_revision_decision_agenda.pdf": 2,
+    "research/specification_revision_review.pdf": 3,
+    "research/validation_report.pdf": 1,
+    "draft/SCSC_rules_draft_bundle.pdf": 33
+  },
+  "scope": "Preservation, references, selected values, PDF correspondence and page structure; not enactment or legal approval."
+}

@@ -1,0 +1,83 @@
+{
+  "method": "Visible Korean syllables [가-힣]; these sources contain no hidden Korean markup. Headings included; not a quality score.",
+  "files": [
+    {
+      "path": "draft/rules_draft.md",
+      "archived_hangul": 6792,
+      "revised_hangul": 5749,
+      "reduction_percent": 15.4
+    },
+    {
+      "path": "draft/subrules/A_decision_rules_draft.md",
+      "archived_hangul": 3940,
+      "revised_hangul": 3444,
+      "reduction_percent": 12.6
+    },
+    {
+      "path": "draft/subrules/B_funding_rules_draft.md",
+      "archived_hangul": 3742,
+      "revised_hangul": 3745,
+      "reduction_percent": -0.1
+    },
+    {
+      "path": "draft/subrules/C_tax_entity_rules_draft.md",
+      "archived_hangul": 1831,
+      "revised_hangul": 1843,
+      "reduction_percent": -0.7
+    },
+    {
+      "path": "draft/subrules/D_discipline_rights_rules_draft.md",
+      "archived_hangul": 2698,
+      "revised_hangul": 2679,
+      "reduction_percent": 0.7
+    },
+    {
+      "path": "draft/policies/P1_membership_registration_OB_access_policy_draft.md",
+      "archived_hangul": 1117,
+      "revised_hangul": 1065,
+      "reduction_percent": 4.7
+    },
+    {
+      "path": "draft/policies/P2_dues_collection_policy_draft.md",
+      "archived_hangul": 596,
+      "revised_hangul": 596,
+      "reduction_percent": 0.0
+    },
+    {
+      "path": "draft/policies/P3_SIG_competition_administration_policy_draft.md",
+      "archived_hangul": 893,
+      "revised_hangul": 882,
+      "reduction_percent": 1.2
+    },
+    {
+      "path": "draft/policies/P4_privacy_policy_draft.md",
+      "archived_hangul": 1435,
+      "revised_hangul": 1415,
+      "reduction_percent": 1.4
+    },
+    {
+      "path": "draft/forms/TF_installation_notice_template.md",
+      "archived_hangul": 206,
+      "revised_hangul": 315,
+      "reduction_percent": -52.9
+    },
+    {
+      "path": "draft/forms/operations_control_manual.md",
+      "archived_hangul": 1805,
+      "revised_hangul": 1625,
+      "reduction_percent": 10.0
+    },
+    {
+      "path": "draft/forms/operations_control_record_templates.md",
+      "archived_hangul": 1775,
+      "revised_hangul": 1178,
+      "reduction_percent": 33.6
+    },
+    {
+      "path": "규정_시행_후_필수_확인_매뉴얼.md",
+      "archived_hangul": 1242,
+      "revised_hangul": 494,
+      "reduction_percent": 60.2
+    }
+  ]
+}
